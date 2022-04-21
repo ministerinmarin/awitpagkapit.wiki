@@ -1,3 +1,5 @@
+(Originally uploaded alphabetically)
+
 [himno ning angeles.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527941/himno.ning.angeles.txt)
 [himno ning mabalacat.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527942/himno.ning.mabalacat.txt)
 [abante mangaldan - mangaldan hymn.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527943/abante.mangaldan.-.mangaldan.hymn.txt)
