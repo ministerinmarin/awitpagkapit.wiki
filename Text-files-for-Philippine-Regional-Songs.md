@@ -1,4 +1,4 @@
-(Originally uploaded alphabetically) Text file dump for the anthems and marches of towns in the Philippines. They are taken from various sources, with many of them from websites/social media pages or requested files from contributors.
+(Originally uploaded alphabetically) Text file dump for the anthems and marches of regions in the Philippines. They are taken from various sources, with many of them from websites/social media pages or requested files from contributors.
 
 [ARMM Hymn (not sung anymore)](https://github.com/ministerinmarin/awitpagkapit/files/8528183/ARMM.hymn.txt)
 
