@@ -1,4 +1,5 @@
 (Originally uploaded alphabetically)
+Text file dump for the anthems and marches of towns in the Philippines. They are taken from various sources, with many of them from websites/social media pages or requested files from contributors.
 
 [himno ning angeles.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527941/himno.ning.angeles.txt)
 [himno ning mabalacat.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527942/himno.ning.mabalacat.txt)
