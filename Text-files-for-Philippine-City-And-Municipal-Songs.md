@@ -1,36 +1,35 @@
 (Originally uploaded alphabetically)
 Text file dump for the anthems and marches of towns in the Philippines. They are taken from various sources, with many of them from websites/social media pages or requested files from contributors.
 
-[abante mangaldan - mangaldan hymn.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527943/abante.mangaldan.-.mangaldan.hymn.txt)
+[Abante Mangaldan](https://github.com/ministerinmarin/awitpagkapit/files/8527943/abante.mangaldan.-.mangaldan.hymn.txt)
 
-[ako ang pulileño.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527944/ako.ang.pulileno.txt)
+[Ako ang Pulileño](https://github.com/ministerinmarin/awitpagkapit/files/8527944/ako.ang.pulileno.txt)
 
-[ang bagong malabon - malabon hymn.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527945/ang.bagong.malabon.-.malabon.hymn.txt)
+[Ang Bagong Malabon](https://github.com/ministerinmarin/awitpagkapit/files/8527945/ang.bagong.malabon.-.malabon.hymn.txt)
 
-[ang banwa kong pinalangga - roxas city hymn.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527946/ang.banwa.kong.pinalangga.-.roxas.city.hymn.txt)
+[Ang Banwa kong Pinalangga](https://github.com/ministerinmarin/awitpagkapit/files/8527946/ang.banwa.kong.pinalangga.-.roxas.city.hymn.txt)
 
-[ang himno ng bacoor.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527947/ang.himno.ng.bacoor.txt)
+[Ang Himno ng Bacoor](https://github.com/ministerinmarin/awitpagkapit/files/8527947/ang.himno.ng.bacoor.txt)
 
-[ang lungsod ng lucena.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527948/ang.lungsod.ng.lucena.txt)
+[Ang Lungsod ng Lucena](https://github.com/ministerinmarin/awitpagkapit/files/8527948/ang.lungsod.ng.lucena.txt)
 
-[antipolo hymn 2.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527949/antipolo.hymn.2.txt)
+[Antipolo Hymn 2](https://github.com/ministerinmarin/awitpagkapit/files/8527949/antipolo.hymn.2.txt)
 
-[antipolo hymn.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527950/antipolo.hymn.txt)
+[Antipolo Hymn](https://github.com/ministerinmarin/awitpagkapit/files/8527950/antipolo.hymn.txt)
 
-[aurora ang bayan ko - aurora isabela hymn.txt]
-(https://github.com/ministerinmarin/awitpagkapit/files/8527951/aurora.ang.bayan.ko.-.aurora.isabela.hymn.txt)
+[Aurora ang Bayan Ko](https://github.com/ministerinmarin/awitpagkapit/files/8527951/aurora.ang.bayan.ko.-.aurora.isabela.hymn.txt)
 
-[awit ng cabiao.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527952/awit.ng.cabiao.txt)
+[Awit ng Cabiao](https://github.com/ministerinmarin/awitpagkapit/files/8527952/awit.ng.cabiao.txt)
 
-[awit ng lungsod ng cotabato.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527953/awit.ng.lungsod.ng.cotabato.txt)
+[Awit ng lungsod ng cotabato.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527953/awit.ng.lungsod.ng.cotabato.txt)
 
 [awit ng lungsod ng meycauayan.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527954/awit.ng.lungsod.ng.meycauayan.txt)
 
 [awit ng lungsod quezon.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527955/awit.ng.lungsod.quezon.txt)
 
-[awit ng mga taga-cardona - cardona hymn.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527957/awit.ng.mga.taga-cardona.-.cardona.hymn.txt)
+[Awit ng mga Taga-Cardona](https://github.com/ministerinmarin/awitpagkapit/files/8527957/awit.ng.mga.taga-cardona.-.cardona.hymn.txt)
 
-[bacolodnon - bacolod city hymn.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527958/bacolodnon.-.bacolod.city.hymn.txt)
+[Bacolodnon](https://github.com/ministerinmarin/awitpagkapit/files/8527958/bacolodnon.-.bacolod.city.hymn.txt)
 
 [baguio haven for all.txt](https://github.com/ministerinmarin/awitpagkapit/files/8527959/baguio.haven.for.all.txt)
 
