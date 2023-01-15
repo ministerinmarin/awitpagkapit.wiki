@@ -1,21 +1,21 @@
 (Originally uploaded alphabetically)
 Text file dump for the anthems and marches of towns in the Philippines. They are taken from various sources, with many of them from websites/social media pages or requested files from contributors.
 
-[Abante Mangaldan](https://github.com/ministerinmarin/awitpagkapit/files/8527943/abante.mangaldan.-.mangaldan.hymn.txt)
+[Abante Mangaldan (Mangaldan, Pangasinan)](https://github.com/ministerinmarin/awitpagkapit/files/8527943/abante.mangaldan.-.mangaldan.hymn.txt)
 
-[Ako ang Pulileño](https://github.com/ministerinmarin/awitpagkapit/files/8527944/ako.ang.pulileno.txt)
+[Ako ang Pulileño (Pulilan, Bulacan)](https://github.com/ministerinmarin/awitpagkapit/files/8527944/ako.ang.pulileno.txt)
 
-[Ang Bagong Malabon](https://github.com/ministerinmarin/awitpagkapit/files/8527945/ang.bagong.malabon.-.malabon.hymn.txt)
+[Ang Bagong Malabon (Malabon, Metro Manila)](https://github.com/ministerinmarin/awitpagkapit/files/8527945/ang.bagong.malabon.-.malabon.hymn.txt)
 
-[Ang Banwa kong Pinalangga](https://github.com/ministerinmarin/awitpagkapit/files/8527946/ang.banwa.kong.pinalangga.-.roxas.city.hymn.txt)
+[Ang Banwa kong Pinalangga (Roxas, Capiz](https://github.com/ministerinmarin/awitpagkapit/files/8527946/ang.banwa.kong.pinalangga.-.roxas.city.hymn.txt)
 
-[Ang Himno ng Bacoor](https://github.com/ministerinmarin/awitpagkapit/files/8527947/ang.himno.ng.bacoor.txt)
+[Ang Himno ng Bacoor (Bacoor, Cavite)](https://github.com/ministerinmarin/awitpagkapit/files/8527947/ang.himno.ng.bacoor.txt)
 
-[Ang Lungsod ng Lucena](https://github.com/ministerinmarin/awitpagkapit/files/8527948/ang.lungsod.ng.lucena.txt)
+[Ang Lungsod ng Lucena (Lucena, independent Highly Urbanized City](https://github.com/ministerinmarin/awitpagkapit/files/8527948/ang.lungsod.ng.lucena.txt)
 
-[Antipolo Hymn 2](https://github.com/ministerinmarin/awitpagkapit/files/8527949/antipolo.hymn.2.txt)
+[Antipolo Hymn (Antipolo, Rizal)](https://github.com/ministerinmarin/awitpagkapit/files/8527950/antipolo.hymn.txt)
 
-[Antipolo Hymn](https://github.com/ministerinmarin/awitpagkapit/files/8527950/antipolo.hymn.txt)
+[Another version of Antipolo Hymn (Antipolo, Rizal)3](https://github.com/ministerinmarin/awitpagkapit/files/8527949/antipolo.hymn.2.txt)
 
 [Aurora ang Bayan Ko](https://github.com/ministerinmarin/awitpagkapit/files/8527951/aurora.ang.bayan.ko.-.aurora.isabela.hymn.txt)
 
