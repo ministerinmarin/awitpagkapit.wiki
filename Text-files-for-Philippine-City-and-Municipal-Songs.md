@@ -1,7 +1,7 @@
 (Originally uploaded alphabetically)
 A text file dump --non-exhaustive-- for the lyric files of theme songs, anthems, and marches (among other songs) about towns and cities in the Philippines. They are taken from various sources, with many of them from websites/social media pages or requested files from contributors. **Awit Pagkapit does not own the rights to each of these song lyrics.**
 
-The text files of lyrics are available to download freely. _Link texts, however, need to be updated in the future._
+The text files of lyrics are available to download freely. All songs and municipal/city names where they are associated with have been labeled based on either usual title, page title, or filename.
 
 [Abante Mangaldan (Mangaldan, Pangasinan)](https://github.com/ministerinmarin/awitpagkapit/files/8527943/abante.mangaldan.-.mangaldan.hymn.txt)
 
@@ -9,7 +9,7 @@ The text files of lyrics are available to download freely. _Link texts, however,
 
 [Ang Bagong Malabon (Malabon, Metro Manila)](https://github.com/ministerinmarin/awitpagkapit/files/8527945/ang.bagong.malabon.-.malabon.hymn.txt)
 
-[Ang Banwa Kong Pinalangga (Roxas, Capiz](https://github.com/ministerinmarin/awitpagkapit/files/8527946/ang.banwa.kong.pinalangga.-.roxas.city.hymn.txt)
+[Ang Banwa Kong Pinalangga (Roxas, Capiz)](https://github.com/ministerinmarin/awitpagkapit/files/8527946/ang.banwa.kong.pinalangga.-.roxas.city.hymn.txt)
 
 [Ang Himno ng Bacoor (Bacoor, Cavite)](https://github.com/ministerinmarin/awitpagkapit/files/8527947/ang.himno.ng.bacoor.txt)
 
@@ -93,17 +93,17 @@ The text files of lyrics are available to download freely. _Link texts, however,
 
 [Himno ng Olongapo (Olongapo, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8527992/himno.ng.olongapo.txt)
 
-[Himno ng Santa Maria (Santa Maria, Bulacan](https://github.com/ministerinmarin/awitpagkapit/files/8527993/himno.ng.santa.maria.txt)
+[Himno ng Santa Maria (Santa Maria, Bulacan)](https://github.com/ministerinmarin/awitpagkapit/files/8527993/himno.ng.santa.maria.txt)
 
 [Himno ng Santo Tomas (Santo Tomas, Batangas)](https://github.com/ministerinmarin/awitpagkapit/files/8527994/himno.ng.santo.tomas.txt)
 
-[Himno ng Trece Martires (Trece Martires, Cavite](https://github.com/ministerinmarin/awitpagkapit/files/8527995/himno.ng.trece.martires.txt)
+[Himno ng Trece Martires (Trece Martires, Cavite)](https://github.com/ministerinmarin/awitpagkapit/files/8527995/himno.ng.trece.martires.txt)
 
 [Himno ning Angeles (Angeles, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8527941/himno.ning.angeles.txt)
 
 [Himno ning Mabalacat (Mabalacat, Pampanga)](https://github.com/ministerinmarin/awitpagkapit/files/8527942/himno.ning.mabalacat.txt)
 
-[Himno ning Macabebe (Macabebe, Pampanga](https://github.com/ministerinmarin/awitpagkapit/files/8528002/himno.ning.macabebe.txt)
+[Himno ning Macabebe (Macabebe, Pampanga)](https://github.com/ministerinmarin/awitpagkapit/files/8528002/himno.ning.macabebe.txt)
 
 [Himno ning Masantol (Masantol, Pampanga)](https://github.com/ministerinmarin/awitpagkapit/files/8528003/himno.ning.masantol.txt)
 
@@ -119,7 +119,7 @@ The text files of lyrics are available to download freely. _Link texts, however,
 
 [I Love Mati](https://github.com/ministerinmarin/awitpagkapit/files/8528010/i.love.mati.txt) *Theme song
 
-[Himnong Iliganon (Iligan, independent Highly Urbanized City](https://github.com/ministerinmarin/awitpagkapit/files/8528011/iligan.among.siyudad.mabuhay.txt)
+[Himnong Iliganon (Iligan, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8528011/iligan.among.siyudad.mabuhay.txt)
 
 [Himno Sang Dakbanwa Sang Iloilo (Iloilo City, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8528012/iloilo.bugal.ko.txt)
 
@@ -127,51 +127,51 @@ The text files of lyrics are available to download freely. _Link texts, however,
 
 [Imno ning Lubao (Lubao, Pampanga)](https://github.com/ministerinmarin/awitpagkapit/files/8528014/imno.ning.lubao.txt)
 
-[imus hymn.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528015/imus.hymn.txt)
+[Imus Hymn (Imus, Cavite)](https://github.com/ministerinmarin/awitpagkapit/files/8528015/imus.hymn.txt)
 
-[isang cainta - one cainta.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528016/isang.cainta.-.one.cainta.txt)
+[One Cainta Hymn (Cainta, Rizal)](https://github.com/ministerinmarin/awitpagkapit/files/8528016/isang.cainta.-.one.cainta.txt) *Also a theme song
 
-[kadluan ng pag-asa - calamba hymn.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528017/kadluan.ng.pag-asa.-.calamba.hymn.txt)
+[Kadluan ng Pag-asa (Calamba, Laguna)](https://github.com/ministerinmarin/awitpagkapit/files/8528017/kadluan.ng.pag-asa.-.calamba.hymn.txt)
 
-[la trinidad hymn.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528018/la.trinidad.hymn.txt)
+[La Trinidad Hymn (La Trinidad, Benguet)](https://github.com/ministerinmarin/awitpagkapit/files/8528018/la.trinidad.hymn.txt)
 
-[lapu-lapu march.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528019/lapu-lapu.march.txt)
+[Lapu-Lapu March (Lapu-Lapu, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8528019/lapu-lapu.march.txt)
 
-[legazpi ngonian.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528020/legazpi.ngonian.txt)
+[Legazpi Ngonian (Legazpi, Albay)](https://github.com/ministerinmarin/awitpagkapit/files/8528020/legazpi.ngonian.txt)
 
-[lipad natividad - natividad hymn.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528021/lipad.natividad.-.natividad.hymn.txt)
+[Lipad Natividad (Natividad, Pangasinan)](https://github.com/ministerinmarin/awitpagkapit/files/8528021/lipad.natividad.-.natividad.hymn.txt)
 
-[lipeño.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528022/lipeno.txt)
+[Lipeno (Lipa, Batangas)](https://github.com/ministerinmarin/awitpagkapit/files/8528022/lipeno.txt)
 
-[lunsod naming mahal - himno ng lunsod ng san pablo.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528023/lunsod.naming.mahal.-.himno.ng.lunsod.ng.san.pablo.txt)
+[Lunsod Naming Mahal (San Pablo, Laguna)](https://github.com/ministerinmarin/awitpagkapit/files/8528023/lunsod.naming.mahal.-.himno.ng.lunsod.ng.san.pablo.txt) *Probably official from the LGU
 
-[mabuhay ang caloocan.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528024/mabuhay.ang.caloocan.txt)
+[Mabuhay ang Caloocan (Caloocan, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8528024/mabuhay.ang.caloocan.txt)
 
-[mabuhay ang taytay.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528025/mabuhay.ang.taytay.txt)
+[Mabuhay ang Taytay (Taytay, Rizal)](https://github.com/ministerinmarin/awitpagkapit/files/8528025/mabuhay.ang.taytay.txt)
 
-[mabuhay san pablo - himno ng san pablo.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528026/mabuhay.san.pablo.-.himno.ng.san.pablo.txt)
+[Mabuhay San Pablo](https://github.com/ministerinmarin/awitpagkapit/files/8528026/mabuhay.san.pablo.-.himno.ng.san.pablo.txt) *Probably DepEd division song for San Pablo, Laguna
 
-[magandang bongabong.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528027/magandang.bongabong.txt)
+[Magandang Bongabong (Bongabong, Oriental Mindoro](https://github.com/ministerinmarin/awitpagkapit/files/8528027/magandang.bongabong.txt)
 
-[mahal kong naga - naga cebu hymn.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528028/mahal.kong.naga.-.naga.cebu.hymn.txt)
+[Mahal kong Naga (Naga, Cebu)](https://github.com/ministerinmarin/awitpagkapit/files/8528028/mahal.kong.naga.-.naga.cebu.hymn.txt)
 
-[makati hymn.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528029/makati.hymn.txt)
+[Makati Hymn (Makati, independent Highly Urbanized City](https://github.com/ministerinmarin/awitpagkapit/files/8528029/makati.hymn.txt)
 
-[mandaue hymn.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528030/mandaue.hymn.txt)
+[Mandaue Hymn (Mandaue, Cebu)](https://github.com/ministerinmarin/awitpagkapit/files/8528030/mandaue.hymn.txt)
 
-[marcha de san ildefonso.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528031/marcha.de.san.ildefonso.txt)
+[Marcha de San Ildefonso (San Ildefonso, Bulacan)](https://github.com/ministerinmarin/awitpagkapit/files/8528031/marcha.de.san.ildefonso.txt)
 
-[marilao hymn.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528033/marilao.hymn.txt)
+[Marilao Hymn (Marilao, Bulacan)](https://github.com/ministerinmarin/awitpagkapit/files/8528033/marilao.hymn.txt)
 
-[martsa ng bustos.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528034/martsa.ng.bustos.txt)
+[Martsa ng Bustos (Bustos, Bulacan)](https://github.com/ministerinmarin/awitpagkapit/files/8528034/martsa.ng.bustos.txt)
 
-[martsa ng makati.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528035/martsa.ng.makati.txt)
+[Martsa ng Makati (Makati, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8528035/martsa.ng.makati.txt)
 
-[martsa ng mandaluyong - mandaluyong march.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528036/martsa.ng.mandaluyong.-.mandaluyong.march.txt)
+[Martsa ng Mandaluyong (Mandaluyong, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8528036/martsa.ng.mandaluyong.-.mandaluyong.march.txt)
 
-[martsa ng pasig.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528037/martsa.ng.pasig.txt)
+[Martsa ng Pasig (Pasig, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8528037/martsa.ng.pasig.txt)
 
-[martsa ng taguig.txt](https://github.com/ministerinmarin/awitpagkapit/files/8528038/martsa.ng.taguig.txt)
+[Martsa ng Taguig (Taguig, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8528038/martsa.ng.taguig.txt)
 
 [Munoz Hymn (Munoz, Nueva Ecija)](https://github.com/ministerinmarin/awitpagkapit/files/8528039/munoz.hymn.txt)
 
@@ -185,13 +185,13 @@ The text files of lyrics are available to download freely. _Link texts, however,
 
 [Ating Lungsod ng Palayan (Palayan, Nueva Ecija)](https://github.com/ministerinmarin/awitpagkapit/files/8528045/palayan.city.march.txt)
 
-[Panabo Hymn (Panabo, Davao del Norte](https://github.com/ministerinmarin/awitpagkapit/files/8528046/panabo.hymn.txt)
+[Panabo Hymn (Panabo, Davao del Norte)](https://github.com/ministerinmarin/awitpagkapit/files/8528046/panabo.hymn.txt)
 
-[Pasay, Mabuhay Ka (Pasay, independent Highly Urbanized City](https://github.com/ministerinmarin/awitpagkapit/files/8528047/pasay.mabuhay.ka.txt)
+[Pasay, Mabuhay Ka (Pasay, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8528047/pasay.mabuhay.ka.txt)
 
 [Pasay, the Travel City (Pasay, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8528048/pasay.the.travel.city.theme.song.txt) *150th anniversary theme song from 2013
 
-[Pozzorubio Hymn (Pozzorubio, Pangasinan](https://github.com/ministerinmarin/awitpagkapit/files/8528049/pozorrubio.hymn.txt)
+[Pozzorubio Hymn (Pozzorubio, Pangasinan)](https://github.com/ministerinmarin/awitpagkapit/files/8528049/pozorrubio.hymn.txt)
 
 [Rodriguez Hymn (Rodriguez, Rizal)](https://github.com/ministerinmarin/awitpagkapit/files/8528050/rodriguez.hymn.txt)
 
@@ -205,7 +205,7 @@ The text files of lyrics are available to download freely. _Link texts, however,
 
 [San Jose, Bayang Hirang (San Jose, Nueva Ecija)](https://github.com/ministerinmarin/awitpagkapit/files/8528051/san.jose.bayang.hirang.txt)
 
-[San Jose del Monte, Mahal kong Bayan (San Jose del Monte, Bulacan](https://github.com/ministerinmarin/awitpagkapit/files/8528053/san.jose.del.monte.mahal.kong.bayan.txt)
+[San Jose del Monte, Mahal kong Bayan (San Jose del Monte, Bulacan)](https://github.com/ministerinmarin/awitpagkapit/files/8528053/san.jose.del.monte.mahal.kong.bayan.txt)
 
 [San Manuel Hymn (San Manuel, Pangasinan)](https://github.com/ministerinmarin/awitpagkapit/files/8528054/san.manuel.hymn.txt)
 
@@ -225,7 +225,7 @@ The text files of lyrics are available to download freely. _Link texts, however,
 
 [Tagaytay Hymn (Tagaytay, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8528063/tagaytay.hymn.txt)
 
-[Tagum, Mabuhay Ka (Tagum, Davao del Norte](https://github.com/ministerinmarin/awitpagkapit/files/8528066/tagum.mabuhay.ka.txt)
+[Tagum, Mabuhay Ka (Tagum, Davao del Norte)](https://github.com/ministerinmarin/awitpagkapit/files/8528066/tagum.mabuhay.ka.txt)
 
 [Tanauan, Bayan Ko (Tanauan, Batangas)](https://github.com/ministerinmarin/awitpagkapit/files/8528067/tanauan.bayan.ko.txt)
 
@@ -237,10 +237,10 @@ The text files of lyrics are available to download freely. _Link texts, however,
 
 [Tena sa Bocaue (Bocaue, Bulacan)](https://github.com/ministerinmarin/awitpagkapit/files/8528071/tena.sa.bocaue.txt) *Theme song
 
-[Tuguegarao City Hymn](https://github.com/ministerinmarin/awitpagkapit/files/8528072/tuguegarao.city.hymn.txt)
+[Tuguegarao City Hymn (Tuguegarao, Cagayan)](https://github.com/ministerinmarin/awitpagkapit/files/8528072/tuguegarao.city.hymn.txt)
 
 [Ugat ng Lahi (Balungao, Pangasinan)](https://github.com/ministerinmarin/awitpagkapit/files/8528073/ugat.ng.lahi.-.balungao.hymn.txt)
 
 [Urdaneta City Hymn (Urdaneta, Pangasinan)](https://github.com/ministerinmarin/awitpagkapit/files/8528074/urdaneta.city.hymn.txt)
 
-[Zamboanga Hermosa (Zamboanga, independent Highly Urbanized City](https://github.com/ministerinmarin/awitpagkapit/files/8528075/zamboanga.hermosa.txt)
+[Zamboanga Hermosa (Zamboanga, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8528075/zamboanga.hermosa.txt)
