@@ -1,5 +1,7 @@
 (Originally uploaded alphabetically)
-Text file dump for the anthems and marches of towns in the Philippines. They are taken from various sources, with many of them from websites/social media pages or requested files from contributors.
+Text file dump for the anthems and marches of towns in the Philippines. They are taken from various sources, with many of them from websites/social media pages or requested files from contributors. **Awit Pagkapit does not own the rights to each of these song lyrics.**
+
+The text files of lyrics are available to download freely. _Link texts, however, need to be updated in the future._
 
 [Abante Mangaldan (Mangaldan, Pangasinan)](https://github.com/ministerinmarin/awitpagkapit/files/8527943/abante.mangaldan.-.mangaldan.hymn.txt)
 
