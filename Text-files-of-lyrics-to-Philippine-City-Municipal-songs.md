@@ -57,7 +57,7 @@ The text files of lyrics are available to download freely. All songs and municip
 
 [Caloocan, Mabuhay Ka (Caloocan, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8527971/caloocan.mabuhay.ka.txt) *Former Caloocan Hymn with lyrics by Enrico Echiverri
 
-[Canlaon, Pinanggang Dakbayan (Canlaon, Negros Oriental)](https://github.com/ministerinmarin/awitpagkapit/files/8527972/canlaon.city.hymn.jayson.brillo.txt) *Contribution by Jayson Brillo
+[Canlaon, Pinanggang Dakbayan (Canlaon, Negros Oriental)](https://github.com/ministerinmarin/awitpagkapit/files/8527972/canlaon.city.hymn.jayson.brillo.txt)
 
 [Carmona Hymn (Carmona, Cavite)](https://github.com/ministerinmarin/awitpagkapit/files/8527973/carmona.hymn.txt)
 
@@ -117,7 +117,7 @@ The text files of lyrics are available to download freely. All songs and municip
 
 [Himnu ning Balen Porac (Porac, Pampanga)](https://github.com/ministerinmarin/awitpagkapit/files/8528009/himnu.ning.balen.porac.txt)
 
-[I Love Mati](https://github.com/ministerinmarin/awitpagkapit/files/8528010/i.love.mati.txt) *Theme song
+[I Love Mati(Mati, Davao Oriental)](https://github.com/ministerinmarin/awitpagkapit/files/8528010/i.love.mati.txt) *Theme song
 
 [Himnong Iliganon (Iligan, independent Highly Urbanized City)](https://github.com/ministerinmarin/awitpagkapit/files/8528011/iligan.among.siyudad.mabuhay.txt)
 
@@ -149,7 +149,7 @@ The text files of lyrics are available to download freely. All songs and municip
 
 [Mabuhay ang Taytay (Taytay, Rizal)](https://github.com/ministerinmarin/awitpagkapit/files/8528025/mabuhay.ang.taytay.txt)
 
-[Mabuhay San Pablo](https://github.com/ministerinmarin/awitpagkapit/files/8528026/mabuhay.san.pablo.-.himno.ng.san.pablo.txt) *Probably DepEd division song for San Pablo, Laguna
+[Mabuhay San Pablo (San Pablo, Laguna)](https://github.com/ministerinmarin/awitpagkapit/files/8528026/mabuhay.san.pablo.-.himno.ng.san.pablo.txt) *Probably DepEd division song for San Pablo, Laguna
 
 [Magandang Bongabong (Bongabong, Oriental Mindoro](https://github.com/ministerinmarin/awitpagkapit/files/8528027/magandang.bongabong.txt)
 
@@ -205,7 +205,7 @@ The text files of lyrics are available to download freely. All songs and municip
 
 [San Jose, Bayang Hirang (San Jose, Nueva Ecija)](https://github.com/ministerinmarin/awitpagkapit/files/8528051/san.jose.bayang.hirang.txt)
 
-[San Jose del Monte, Mahal kong Bayan (San Jose del Monte, Bulacan)](https://github.com/ministerinmarin/awitpagkapit/files/8528053/san.jose.del.monte.mahal.kong.bayan.txt)
+[San Jose del Monte, Mahal Kong Bayan (San Jose del Monte, Bulacan)](https://github.com/ministerinmarin/awitpagkapit/files/8528053/san.jose.del.monte.mahal.kong.bayan.txt)
 
 [San Manuel Hymn (San Manuel, Pangasinan)](https://github.com/ministerinmarin/awitpagkapit/files/8528054/san.manuel.hymn.txt)
 
@@ -213,7 +213,7 @@ The text files of lyrics are available to download freely. All songs and municip
 
 [San Pedro March (San Pedro, Laguna)](https://github.com/ministerinmarin/awitpagkapit/files/8528056/san.pedro.march.txt)
 
-[Santa Barbara, Bugal Kag Pinalangga Ko (Santa Barbara, Iloilo)](https://github.com/ministerinmarin/awitpagkapit/files/8528057/santa.barbara.bugal.kag.pinalangga.ko.txt)
+[Santa Barbara, Bugal kag Pinalangga Ko (Santa Barbara, Iloilo)](https://github.com/ministerinmarin/awitpagkapit/files/8528057/santa.barbara.bugal.kag.pinalangga.ko.txt)
 
 [Santa Cruz Hymn (Santa Cruz, Laguna)](https://github.com/ministerinmarin/awitpagkapit/files/8528058/santa.cruz.laguna.hymn.txt)
 
